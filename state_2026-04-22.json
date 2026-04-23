@@ -1,0 +1,58 @@
+{
+  "open_trades": {},
+  "closed_trades": [
+    {
+      "symbol": "HEROMOTOCO",
+      "entry": 5277.5,
+      "sl": 5274.03,
+      "target1": 5284.44,
+      "target2": 5287.91,
+      "qty": 864,
+      "buy_order": "PAPER-HEROMOTOCO-1776839228",
+      "sl_order": "PAPER-SL-HEROMOTOCO-1776839228",
+      "t1_hit": false,
+      "time": "2026-04-22 11:57:08",
+      "rsi": 64.9,
+      "rr": 2.0,
+      "reasons": [
+        "RSI 64.9",
+        "MACD bullish",
+        "Above VWAP",
+        "Vol 3.3x avg",
+        "Breakout"
+      ],
+      "exit_price": 5272.5,
+      "exit_reason": "STOP LOSS HIT",
+      "pnl": -4320.0,
+      "exit_time": "2026-04-22 12:05:55"
+    },
+    {
+      "symbol": "HINDALCO",
+      "entry": 1032.9,
+      "sl": 1032.08,
+      "target1": 1034.54,
+      "target2": 1035.36,
+      "qty": 3658,
+      "buy_order": "PAPER-HINDALCO-1776839046",
+      "sl_order": "PAPER-SL-HINDALCO-1776839046",
+      "t1_hit": false,
+      "time": "2026-04-22 11:54:06",
+      "rsi": 60.7,
+      "rr": 2.0,
+      "reasons": [
+        "EMA bullish stack",
+        "RSI 60.7",
+        "MACD bullish",
+        "Above VWAP",
+        "Vol 1.5x avg",
+        "Breakout"
+      ],
+      "exit_price": 1032.050048828125,
+      "exit_reason": "STOP LOSS HIT",
+      "pnl": -3109.12,
+      "exit_time": "2026-04-22 12:15:59"
+    }
+  ],
+  "daily_pnl": -7429.121386719083,
+  "daily_loss": 7429.121386719083
+}
